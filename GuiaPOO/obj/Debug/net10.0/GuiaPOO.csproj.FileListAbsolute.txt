@@ -1,0 +1,14 @@
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\bin\Debug\net10.0\GuiaPOO.exe
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\bin\Debug\net10.0\GuiaPOO.deps.json
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\bin\Debug\net10.0\GuiaPOO.runtimeconfig.json
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\bin\Debug\net10.0\GuiaPOO.dll
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\bin\Debug\net10.0\GuiaPOO.pdb
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\obj\Debug\net10.0\GuiaPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\obj\Debug\net10.0\GuiaPOO.AssemblyInfoInputs.cache
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\obj\Debug\net10.0\GuiaPOO.AssemblyInfo.cs
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\obj\Debug\net10.0\GuiaPOO.csproj.CoreCompileInputs.cache
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\obj\Debug\net10.0\GuiaPOO.dll
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\obj\Debug\net10.0\refint\GuiaPOO.dll
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\obj\Debug\net10.0\GuiaPOO.pdb
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\obj\Debug\net10.0\GuiaPOO.genruntimeconfig.cache
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\GuiaPOO\obj\Debug\net10.0\ref\GuiaPOO.dll
