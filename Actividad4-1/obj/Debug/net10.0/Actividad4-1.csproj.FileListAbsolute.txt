@@ -1,0 +1,15 @@
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\bin\Debug\net10.0\Actividad4-1.exe
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\bin\Debug\net10.0\Actividad4-1.deps.json
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\bin\Debug\net10.0\Actividad4-1.runtimeconfig.json
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\bin\Debug\net10.0\Actividad4-1.dll
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\bin\Debug\net10.0\Actividad4-1.pdb
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\obj\Debug\net10.0\Actividad4-1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\obj\Debug\net10.0\Actividad4-1.AssemblyInfoInputs.cache
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\obj\Debug\net10.0\Actividad4-1.AssemblyInfo.cs
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\obj\Debug\net10.0\Actividad4-1.csproj.CoreCompileInputs.cache
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\obj\Debug\net10.0\Actividad4-1.sourcelink.json
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\obj\Debug\net10.0\Actividad4-1.dll
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\obj\Debug\net10.0\refint\Actividad4-1.dll
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\obj\Debug\net10.0\Actividad4-1.pdb
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\obj\Debug\net10.0\Actividad4-1.genruntimeconfig.cache
+C:\Users\Luis Hernandez\Desktop\Actividad\11-30-2026\POO\Actividad4-1\obj\Debug\net10.0\ref\Actividad4-1.dll
